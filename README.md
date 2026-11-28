@@ -6,7 +6,7 @@
 
 **Kosher Jewish music. Ad-free. Curated.**
 
-[![Download APK](https://img.shields.io/badge/Download-APK%201.0.0-1f6feb?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adminsh774/niggun-android/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download-APK%201.0.1-1f6feb?style=for-the-badge&logo=android&logoColor=white)](https://github.com/adminsh774/niggun-android/releases/latest)
 [![Web app](https://img.shields.io/badge/Open-Web%20app-c9a227?style=for-the-badge)](https://play.sh774.uk)
 ![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)
 
@@ -34,7 +34,7 @@ This is the native Android app. It looks exactly like the web app at [play.sh774
 ## Install
 
 1. On your Android phone, open the [latest release](https://github.com/adminsh774/niggun-android/releases/latest).
-2. Tap **Niggun-1.0.0.apk** to download it.
+2. Tap **Niggun-1.0.1.apk** to download it.
 3. Open the downloaded file. If Android asks, allow installing apps from this source.
 4. Tap **Install**, then open Niggun.
 
